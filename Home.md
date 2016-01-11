@@ -14,9 +14,9 @@ The current implementation is based on Quagga and is designed for IPv4 networks 
 ## Other contributions
 
 This repository also provides:
-* [a telnet wrapper](https://github.com/ibgp2/ibgp2/blob/master/dce/source/ns-3-dce/myscripts/ns-3-dce-quagga/model/telnet-wrapper.cc)
-* [a tcpdump wrapper](https://github.com/ibgp2/ibgp2/blob/master/dce/source/ns-3-dce/myscripts/ns-3-dce-quagga/model/tcpdump-wrapper.cc)
-* [a partial quagga wrapper](https://github.com/ibgp2/ibgp2/tree/master/dce/source/ns-3-dce/myscripts/ns-3-dce-quagga/model/quagga), which extend the original implementation provided in ns-3.
+* [a telnet wrapper](https://github.com/ibgp2/ibgp2/blob/master/dce/source/ns-3-dce/myscripts/ns-3-dce-quagga/model/telnet-wrapper.cc), which allows to query quagga daemons running on nodes during the simulation.
+* [a tcpdump wrapper](https://github.com/ibgp2/ibgp2/blob/master/dce/source/ns-3-dce/myscripts/ns-3-dce-quagga/model/tcpdump-wrapper.cc), which allows to print packets content in a human readable way. It requires `tcpdump` to be installed.
+* [a quagga wrapper](https://github.com/ibgp2/ibgp2/tree/master/dce/source/ns-3-dce/myscripts/ns-3-dce-quagga/model/quagga), which significantly extends the original implementation provided in ns-3.
 
 For further detail, please visit the [[Debugging wiki page|Debugging]].
 
