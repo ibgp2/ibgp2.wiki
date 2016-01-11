@@ -9,6 +9,8 @@ iBGP2 was imagined during at the end of my thesis at Orange Labs (2005-2008), an
 
 iBGP2 daemon is running on every router of the simulated AS. It manages the way a BGP router redistributes its BGP routes to its iBGP2 peers (which corresponds to its IGP peer). A router `u` redistributes to a router `v` the BGP routes related to a next-hop `n` iif `u` belongs to the shortest path from `v` to `u` (iBGP2 route redistribution rule). By doing so, each BGP router learns its best possible egress point(s) for any BGP prefix. Once BGP has converged, the routing is proved to be stable, optimal, and loop-free, since the network behaves as if it was using an iBGP full mesh.
 
+The current implementation is based on Quagga and is designed for IPv4 networks using OSPF without area. The current implementation could be improved to support IPv6 networks, to support other IGP link state protocols such as IS-IS, and to support IGP areas.
+
 ## Other contributions
 
 This repository also provides:
