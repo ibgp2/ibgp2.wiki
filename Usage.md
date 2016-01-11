@@ -68,4 +68,10 @@ This is why you can see in [`datasets/article/prefix.all`](https://github.com/ib
 
 Unfortunately, ns3-dce does not yet provide the functions to write the resulting configuration file on the file system, and that is why the bgpd configuration file will remain quite empty at the end of the simulation.
 
-To tackle this issue, iBGP2 triggers `write terminal` commands in bgpd which are stored in the output directory (see `*_ibgpv2_bgp.txt` files.
+To tackle this issue, iBGP2 triggers `write terminal` commands in bgpd which are stored in the output directory (see `*_ibgpv2_bgp.txt` files.)
+
+### How to perform some other measurements?
+
+Basically, you could add at the end of the `main` function of [dce-ibgpv2-simu.cc](https://github.com/ibgp2/ibgp2/blob/master/dce/source/ns-3-dce/myscripts/ns-3-dce-quagga/example/dce-ibgpv2-simu.cc) some additional quagga queries.
+
+Then you could update [gnuplot1_curves.py](https://github.com/ibgp2/ibgp2/blob/master/scripts/gnuplot1_curves.py) (see `process_run`, `parse_bgpd`, `parse_zebra` functions) to handle these additional logs.
