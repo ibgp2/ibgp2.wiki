@@ -24,9 +24,18 @@ Each router of the AS runs iBGP2. This daemon discovers the IGP topology by snif
 * The sniffer could be extended to support other link-state IGP protocol such as IS-IS.
 * The current implementation does not support OSPF areas.
 
-### Input files:
+## Installation
 
-Examples could be found in datasets/article.
+1. Checkout the repository.
+2. Configure env.sh to define where are installed the ns3 sources.
+3. Backup your ns3 source tree because iBGP2 installation will alter some files.
+4. Run install.sh
+
+## Usage
+
+### Input files
+
+Example could be found in datasets/article.
 
 The simulator uses the following input files.
 - _igp.csv:_ each line correspond to an IGP link. It is made of two router names and an unsigned integer corresponding to the OSPF weight set up from the first router to the second router. A OSPF network is built for each IGP link. Note that |u,v| and |v,u| metrics may differ (asymetric link).
@@ -36,6 +45,14 @@ The simulator uses the following input files.
 
 The simulation time must be enough long to guarantee that BGP has converged.
 
+### Running a simulation
+
+Simulation are launched using the script run.sh, which use the default dataset ("article") sorted in $IBGP2_GIT/datasets/article.
+
+1. If you want to run the simulation with custom input files, update run.sh. The role and the format of input files is detailed in the previous section.
+2. Run run.sh from a terminal.
+3. Output files (e.g. routers' filesystem) are moved in $IBGP2_GIT/results/$dataset/$mode. Example: /home/johndoe/git/ibgp2/results/article/ibgp2
+ 
 ## FAQ
 
 ### What are "fake links" ?
@@ -89,6 +106,5 @@ Thesis (in french):
 Patents:
 * [english](https://www.google.com.ar/patents/WO2010010265A3?cl=en)
 * [french](http://google.com/patents/WO2010010265A2?cl=ja)
-
 
 
