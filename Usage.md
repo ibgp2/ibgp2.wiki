@@ -56,8 +56,16 @@ In our simulations, a simulated AS (AS2) learns BGP routes via eBGP sessions. eB
 
 ### Why did you used a small topology?
 
-Mainly because the simulation time is already quite long. In the paper I evaluate how the network behaves when route equally good in terms of local-pref, as-path, med for every possible subset of ASBR. Unfortunately to evaluate CPU usage, I cannot group all these simulation in a single run, I can only group in a single run the subset of same size. This is why you can see in [`datasets/article/prefix.all`](https://github.com/ibgp2/ibgp2/blob/master/datasets/article/prefixes_all) several csv files. Each `prefix'N'.csv` lists all the subsets of size `N`.
+Mainly because the simulation time is already quite long. Indeed, in the paper, I had to evaluate how the network behaves when route equally good in terms of local-pref, as-path, med for every possible subset of ASBR. Moreover, for each prefix files, I had to perform 3 runs (one when the AS uses a full mesh, another one when it uses iBGP2, and a last one when it use RR).
 
-### Why bgpd.conf remains empty at the end of the iBGP2 runs?
+### Why is there several prefix files?
+
+Unfortunately, to evaluate CPU usage, we couldn't group all these simulations in a single run; we could only group in a single run the subsets of same size. Each of these sizes leads to a prefix file.
+
+This is why you can see in [`datasets/article/prefix.all`](https://github.com/ibgp2/ibgp2/blob/master/datasets/article/prefixes_all) several csv files. Each `prefix'N'.csv` lists all the subsets of size `N`.
+
+### Why bgpd.conf remains empty at the end of the iBGP2 simulation runs?
 
 Unfortunately, ns3-dce does not yet provide the functions to write the resulting configuration file on the file system, and that is why the bgpd configuration file will remain quite empty at the end of the simulation.
+
+To tackle this issue, iBGP2 triggers `write terminal` commands in bgpd which are stored in the output directory (see `*_ibgpv2_bgp.txt` files.
