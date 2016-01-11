@@ -3,11 +3,11 @@
 
 iBGP2 is a new scalable redistribution route mechanism designed for wide Autonomous System leading to stable and optimal routing.
 
-iBGP2 was imagined during at the end of the [thesis](http://marcolivier.buob.pagesperso-orange.fr/pdf/thesis.pdf) of Marc-Olivier Buob at Orange Labs (2005-2008).
+iBGP2 has been imagined during at the end of the [thesis](http://marcolivier.buob.pagesperso-orange.fr/pdf/thesis.pdf) of Marc-Olivier Buob at Orange Labs (2005-2008).
 
 iBGP2 is presented in [INFOCOM'2016](http://infocom2016.ieee-infocom.org/program) in the article _"iBGP2: a scalable iBGP2 redistribution mechanism leading to optimal routing"_, written by [Marc-Olivier Buob](http://marcolivier.buob.pagesperso-orange.fr/) (Alcatel-Lucent), Anthony Lambert (Orange Labs), [Steve Uhlig](http://www.eecs.qmul.ac.uk/~steve/) (Queen Mary University of London).
 
-I implemented the most of the code in C++ using ns3-dce in 2015. This implementation has been initiated by Alexandre Morignot during its internship in 2015 at Orange Labs.
+Marc-Olivier Buob has implemented the most of the code in C++ using ns3-dce in 2015. It is based on a first implementation realized by Alexandre Morignot during its internship in 2015 at Orange Labs.
 
 ## Key idea
 
