@@ -1,7 +1,7 @@
 
 # Welcome to the iBGP2 repository
 
-This site provides the sources used in the article "iBGP2: a scalable iBGP2 redistribution mechanism leading to optimal routing" (Marc-Olivier Buob, Anthony Lambert, Steve Uhlig, INFOCOM'2016).
+This site provides the sources used in the article "iBGP2: a scalable iBGP2 redistribution mechanism leading to optimal routing" ([Marc-Olivier Buob](http://marcolivier.buob.pagesperso-orange.fr/), Anthony Lambert, [Steve Uhlig](http://www.eecs.qmul.ac.uk/~steve/), [INFOCOM'2016](http://infocom2016.ieee-infocom.org/program)).
 
 iBGP2 was imagined during at the end of my thesis at Orange Labs (2005-2008), and implemented and published in 2015.
 
