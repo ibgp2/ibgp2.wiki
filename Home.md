@@ -1,5 +1,5 @@
 
-# Welcome to iBGP2 repository
+# Welcome to the iBGP2 repository
 
 This site provides the sources used in the article "iBGP2: a scalable iBGP2 redistribution mechanism leading to optimal routing" (Marc-Olivier Buob, Anthony Lambert, Steve Uhlig, INFOCOM'2016).
 
