@@ -26,8 +26,8 @@ Each router of the AS runs iBGP2. This daemon discovers the IGP topology by snif
 
 ## Installation
 
-1. Checkout the repository.
-2. Configure env.sh to define where are installed the ns3 sources.
+1. Clone the repository.
+2. Configure env.sh to define where are installed the ns3 sources. It is important to set the IBGP2_GIT variable to the directory containing the cloned repository.  
 3. Backup your ns3 source tree because iBGP2 installation will alter some files.
 4. Run install.sh
 
@@ -47,7 +47,7 @@ The simulation time must be enough long to guarantee that BGP has converged.
 
 ### Running a simulation
 
-Simulation are launched using the script run.sh, which use the default dataset ("article") sorted in $IBGP2_GIT/datasets/article.
+Simulation are launched using the script run.sh, which use the default dataset ("article") provided in datasets/article.
 
 1. If you want to run the simulation with custom input files, update run.sh. The role and the format of input files is detailed in the previous section.
 2. Run run.sh from a terminal.
